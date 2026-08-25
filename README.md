@@ -1,6 +1,7 @@
 # Elements of Topology, Differential Geometry and General Relativity for Physicists: A Mathematica-based Tutorial Approach
 
 *Supplementary Mathematica notebooks for the book of the same title.*
+[arxiv:2608.23266](https://arxiv.org/abs/2608.23266)
 
 This repository collects the **Wolfram Mathematica** notebooks that accompany the book
 *Elements of Topology, Differential Geometry and General Relativity for Physicists: A Mathematica‑based
