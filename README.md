@@ -179,8 +179,9 @@ If you use these notebooks, please cite the accompanying book:
 
 > B. Ananthanarayan, S. Bera, S. Chakrabarty, S. Das, A. Lahiri, S. Sheikh, and S. Talukdar,
 > *Elements of Topology, Differential Geometry and General Relativity for Physicists:
-> A Mathematica‑based Tutorial Approach*, [Publisher], [Year].
-<!-- Fill in publisher, year, edition, and ISBN/DOI (and a link) once available. -->
+> A Mathematica‑based Tutorial Approach*, arXiv:2608.23266 (2026),
+> [https://arxiv.org/abs/2608.23266](https://arxiv.org/abs/2608.23266).
+<!-- Add publisher, year, edition, and ISBN/DOI once the book is published. -->
 
 Please also credit the third‑party packages under [Bundled packages & credits](#bundled-packages--credits).
 
