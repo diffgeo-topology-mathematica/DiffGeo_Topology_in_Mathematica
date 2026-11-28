@@ -1087,7 +1087,7 @@ Cell[BoxData[
       RowBox[{"Ampere", "'"}], "s", " ", "law"}], ";", " ", 
      RowBox[{"physically", " ", "d", 
       RowBox[{"(", 
-       RowBox[{"star", " ", "F"}], ")"}], " ", "equals", " ", "the", " ", 
+       RowBox[{"star", " ", "F"}], ")"}], " ", "equals", " ", "minus", " ", "the", " ", 
       "source", " ", "star", " ", "j"}]}]}], " ", "*)"}], 
   "\[IndentingNewLine]", 
   RowBox[{"Ans2", "=", 
@@ -1297,7 +1297,7 @@ Cell[BoxData[
      RowBox[{
       RowBox[{"the", " ", "field", " ", "equation", " ", "d", 
        RowBox[{"(", 
-        RowBox[{"star", " ", "F"}], ")"}]}], " ", "=", " ", 
+        RowBox[{"star", " ", "F"}], ")"}]}], " ", "=", " ", "-", 
       RowBox[{
       "star", " ", "j", " ", "supplies", " ", "the", " ", "charge", " ", 
        "and", " ", "current", " ", "sources"}]}]}]}], " ", "*)"}], 

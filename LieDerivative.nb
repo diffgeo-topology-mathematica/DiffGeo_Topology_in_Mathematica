@@ -100,7 +100,7 @@ Cell[CellGroupData[{
 
 Cell[BoxData[{
  RowBox[{
-  RowBox[{"d", "=", " ", 
+  RowBox[{"g", "=", " ", 
    RowBox[{
     RowBox[{"x", "^", "2"}], " ", "+", " ", 
     RowBox[{"y", "^", "2"}]}]}], ";"}], "\[IndentingNewLine]", 
@@ -111,7 +111,7 @@ Cell[BoxData[{
      RowBox[{"-", "y"}], " ", 
      RowBox[{"X", "[", "x", "]"}]}], " ", "+", " ", 
     RowBox[{"x", " ", 
-     RowBox[{"X", "[", "y", "]"}]}]}], ",", "d"}], "]"}]}], "Input",
+     RowBox[{"X", "[", "y", "]"}]}]}], ",", "g"}], "]"}]}], "Input",
  CellChangeTimes->{{3.9649505849125996`*^9, 3.9649505860205717`*^9}},
  CellLabel->"In[47]:="],
 

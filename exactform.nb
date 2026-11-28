@@ -395,14 +395,7 @@ Cell[BoxData[
  CellLabel->"Out[12]=",ExpressionUUID->"ab22f448-c5e3-4948-9bbd-5fa05ddd574e"]
 }, Open  ]],
 
-Cell[BoxData[
- RowBox[{"(*", " ", 
-  RowBox[{
-   RowBox[{
-   "Is", " ", "there", " ", "an", " ", "eta2", " ", "such", " ", "that", " ", 
-    "omega2"}], "=", " ", 
-   RowBox[{
-    RowBox[{"d", " ", "[", "eta2", "]"}], "?"}]}], " ", "*)"}]], "Input",
+Cell[BoxData[RowBox[{"(*", " ", RowBox[{RowBox[{RowBox[{"Is", " ", "there", " ", "an", " ", "eta2", " ", "such", " ", "that", " ", "omega2"}], " ", "=", " ", RowBox[{RowBox[{RowBox[{RowBox[{"d", "[", "eta2", "]"}], "?", " ", "The"}], " ", "eta2", " ", "below", " ", "gives", " ", RowBox[{"d", "[", "eta2", "]"}]}], " ", "=", " ", RowBox[{RowBox[{"-", "omega2"}], " ", RowBox[{"(", RowBox[{RowBox[{RowBox[{"d", "[", "eta2", "]"}], " ", "+", " ", "omega2"}], " ", "//", " ", RowBox[{"Simplify", " ", "returns", " ", "0"}]}], ")"}]}]}]}], ",", " ", RowBox[{"so", " ", "-", RowBox[{"eta2", " ", "is", " ", "such", " ", "a", " ", "form"}]}]}], " ", "*)"}]], "Input",
  CellChangeTimes->{{3.9712049510333757`*^9, 3.971204975455413*^9}},
  CellLabel->"In[13]:=",ExpressionUUID->"0655784f-1dfd-49c9-b94a-ffb50fc61053"],
 

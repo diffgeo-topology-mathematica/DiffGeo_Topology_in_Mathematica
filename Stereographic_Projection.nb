@@ -128,7 +128,7 @@ Cell[BoxData[
        "]"}]}], "\[IndentingNewLine]", "\[IndentingNewLine]", "]"}], ",", 
     RowBox[{"{", 
      RowBox[{"\[Theta]", ",", 
-      RowBox[{"0", "-", "\[Delta]"}], ",", 
+      "\[Delta]", ",", 
       RowBox[{"Pi", "-", "\[Delta]"}]}], "}"}]}], "]"}]}]], "Input",
  CellChangeTimes->{{3.945075154628663*^9, 3.945075390393197*^9}, {
   3.9450754382420087`*^9, 3.945075493119223*^9}, {3.945075535315112*^9, 
@@ -147,12 +147,12 @@ Cell[BoxData[
     Typeset`bookmarkMode$$ = "Menu", Typeset`animator$$, Typeset`animvar$$ = 
     1, Typeset`name$$ = "\"untitled\"", Typeset`specs$$ = {{
       Hold[$CellContext`\[Theta]$$], 
-      Rational[-1, 1000], Rational[-1, 1000] + Pi}}, Typeset`size$$ = {
+      Rational[1, 1000], Rational[-1, 1000] + Pi}}, Typeset`size$$ = {
     463.19999999999993`, {179., 184.}}, Typeset`update$$ = 0, 
     Typeset`initDone$$, Typeset`skipInitDone$$ = True}, 
     DynamicBox[Manipulate`ManipulateBoxes[
      1, StandardForm, 
-      "Variables" :> {$CellContext`\[Theta]$$ = Rational[-1, 1000]}, 
+      "Variables" :> {$CellContext`\[Theta]$$ = Rational[1, 1000]}, 
       "ControllerVariables" :> {}, 
       "OtherVariables" :> {
        Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
@@ -180,7 +180,7 @@ Cell[BoxData[
              Element[{$CellContext`x, $CellContext`y}, 
               Circle[]]], {$CellContext`x, $CellContext`y}]]]]], 
       "Specifications" :> {{$CellContext`\[Theta]$$, 
-         Rational[-1, 1000], Rational[-1, 1000] + Pi}}, "Options" :> {}, 
+         Rational[1, 1000], Rational[-1, 1000] + Pi}}, "Options" :> {}, 
       "DefaultOptions" :> {}],
      ImageSizeCache->{510., {221.634033203125, 227.365966796875}},
      SingleEvaluation->True],
