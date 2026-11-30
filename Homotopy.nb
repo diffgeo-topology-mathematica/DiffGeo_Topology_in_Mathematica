@@ -3,17 +3,17 @@
 (*** Wolfram Notebook File ***)
 (* http://www.wolfram.com/nb *)
 
-(* CreatedBy='Mathematica 12.3' *)
+(* CreatedBy='Wolfram 15.0' *)
 
 (*CacheID: 234*)
 (* Internal cache information:
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
-NotebookDataPosition[       158,          7]
-NotebookDataLength[     32171,        798]
-NotebookOptionsPosition[     30389,        761]
-NotebookOutlinePosition[     30725,        776]
-CellTagsIndexPosition[     30682,        773]
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     33718,        814]
+NotebookOptionsPosition[     31875,        776]
+NotebookOutlinePosition[     32267,        792]
+CellTagsIndexPosition[     32224,        789]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -24,7 +24,9 @@ Cell[BoxData[
   "This", " ", "notebook", " ", "shows", " ", "the", " ", "homptopy", " ", 
    "of", " ", "a", " ", "solid", " ", "disk", " ", "in", " ", "2", "D"}], 
   "*)"}]], "Input",
- CellChangeTimes->{{3.992420890732148*^9, 3.9924209163107014`*^9}}],
+ CellChangeTimes->{{3.992420890732148*^9, 
+  3.9924209163107014`*^9}},ExpressionUUID->"4cefc290-eb12-4d89-ae1c-\
+e7620197db6d"],
 
 Cell[CellGroupData[{
 
@@ -37,8 +39,8 @@ Cell[BoxData[
      "to", " ", "its", " ", 
      RowBox[{"center", ":", " ", 
       RowBox[{
-      "the", " ", "light", " ", "gray", " ", "unit", " ", "disk", " ", "is", 
-       " ", "the", " ", "fixed", " ", "2", "D", " ", "region"}]}]}], ",", " ", 
+      "the", " ", "light", " ", "gray", " ", "unit", " ", "disk", " ", "is", " ",
+        "the", " ", "fixed", " ", "2", "D", " ", "region"}]}]}], ",", " ", 
     RowBox[{
      RowBox[{
      "while", " ", "the", " ", "blue", " ", "disk", " ", "of", " ", "radius", 
@@ -49,8 +51,7 @@ Cell[BoxData[
        "to", " ", 
       RowBox[{"0.95", ".", " ", "Visualizes"}], " ", "that", " ", "a", " ", 
       "disk", " ", "is", " ", "contractible"}]}], ",", " ", 
-    RowBox[{
-    "so", " ", "its", " ", "fundamental", " ", "group", " ", "is", " ", 
+    RowBox[{"so", " ", "its", " ", "fundamental", " ", "group", " ", "is", " ", 
      RowBox[{"trivial", "."}]}]}], " ", "*)"}], "\[IndentingNewLine]", 
   RowBox[{
    RowBox[{"Manipulate", "[", 
@@ -62,8 +63,7 @@ Cell[BoxData[
          RowBox[{"Disk", "[", 
           RowBox[{
            RowBox[{"{", 
-            RowBox[{"0", ",", "0"}], "}"}], ",", "1"}], "]"}], ",", "Blue", 
-         ",", 
+            RowBox[{"0", ",", "0"}], "}"}], ",", "1"}], "]"}], ",", "Blue", ",", 
          RowBox[{"Disk", "[", 
           RowBox[{
            RowBox[{"{", 
@@ -94,7 +94,7 @@ Cell[BoxData[
    3.9635336390804715`*^9}, {3.963533722348184*^9, 3.9635337250315824`*^9}, {
    3.9635340484481916`*^9, 3.9635340505125737`*^9}, 3.963534098217619*^9, 
    3.9635341881617208`*^9},
- CellLabel->"In[34]:="],
+ CellLabel->"In[34]:=",ExpressionUUID->"cdb82808-a978-48cd-ac39-cbe155c002c3"],
 
 Cell[BoxData[
  TagBox[
@@ -132,24 +132,31 @@ Cell[BoxData[
    StripOnInput->False],
   Manipulate`InterpretManipulate[1]]], "Output",
  CellChangeTimes->{3.963534191481553*^9},
- CellLabel->"Out[34]="]
+ CellLabel->"Out[34]=",ExpressionUUID->"b354dc9f-8472-4403-96af-3fea25ede88b"]
 }, Open  ]],
 
 Cell[BoxData[""], "Input",
  CellChangeTimes->{{3.9635333610246277`*^9, 3.963533386281458*^9}, {
-  3.963533976184149*^9, 3.9635339803729796`*^9}}],
+  3.963533976184149*^9, 
+  3.9635339803729796`*^9}},ExpressionUUID->"3de8f87f-31bc-49b4-a11b-\
+8033341bb970"],
 
 Cell[BoxData[""], "Input",
  CellChangeTimes->{{3.963533381579937*^9, 3.9635333834468975`*^9}, 
-   3.963533981435215*^9}],
+   3.963533981435215*^9},ExpressionUUID->"1480818e-9872-4368-a2f5-\
+8c66f2bb043d"],
 
 Cell[BoxData[""], "Input",
  CellChangeTimes->{{3.963533419826353*^9, 3.963533419826353*^9}, {
   3.9635334815544987`*^9, 3.963533513713058*^9}, {3.963533559889824*^9, 
-  3.963533566965249*^9}, {3.963533968329425*^9, 3.9635339831125703`*^9}}],
+  3.963533566965249*^9}, {3.963533968329425*^9, 
+  3.9635339831125703`*^9}},ExpressionUUID->"3a68890d-52f5-4e6e-9b9f-\
+567430325241"],
 
 Cell[BoxData[""], "Input",
- CellChangeTimes->{{3.963533957660185*^9, 3.963533964389222*^9}}],
+ CellChangeTimes->{{3.963533957660185*^9, 
+  3.963533964389222*^9}},ExpressionUUID->"6af4ee69-168e-4022-a457-\
+18522f1c6736"],
 
 Cell[CellGroupData[{
 
@@ -170,12 +177,12 @@ Cell[BoxData[
      "t", " ", "and", " ", "inner", " ", "white", " ", "hole", " ", "of", " ",
        "radius", " ", "0.2", 
       RowBox[{"(", 
-       RowBox[{"1", "-", "t"}], ")"}], " ", "is", " ", "drawn", " ", "as", 
-      " ", "a", " ", "blue", " ", "disk", " ", "overlaid", " ", "by", " ", 
-      "a", " ", "smaller", " ", "white", " ", 
-      RowBox[{"disk", ".", " ", "As"}], " ", "t", " ", "runs", " ", "from", 
-      " ", "0", " ", "to", " ", "0.9", " ", "the", " ", "whole", " ", "ring", 
-      " ", "scales", " ", "uniformly", " ", "toward", " ", "the", " ", 
+       RowBox[{"1", "-", "t"}], ")"}], " ", "is", " ", "drawn", " ", "as", " ",
+       "a", " ", "blue", " ", "disk", " ", "overlaid", " ", "by", " ", "a", " ",
+       "smaller", " ", "white", " ", 
+      RowBox[{"disk", ".", " ", "As"}], " ", "t", " ", "runs", " ", "from", " ",
+       "0", " ", "to", " ", "0.9", " ", "the", " ", "whole", " ", "ring", " ",
+       "scales", " ", "uniformly", " ", "toward", " ", "the", " ", 
       "origin"}]}], ",", " ", 
     RowBox[{
     "illustrating", " ", "the", " ", "deformation", " ", "retraction", " ", 
@@ -215,8 +222,8 @@ Cell[BoxData[
             RowBox[{"0", ",", "0"}], "}"}], ",", 
            RowBox[{
             RowBox[{"(", 
-             RowBox[{"1", "-", "t"}], ")"}], "*", "0.2"}]}], "]"}]}], "}"}], 
-       ",", "\[IndentingNewLine]", 
+             RowBox[{"1", "-", "t"}], ")"}], "*", "0.2"}]}], "]"}]}], "}"}], ",",
+        "\[IndentingNewLine]", 
        RowBox[{"PlotRange", "->", 
         RowBox[{"{", 
          RowBox[{
@@ -238,7 +245,7 @@ Cell[BoxData[
  CellChangeTimes->{{3.9635338630239415`*^9, 3.9635338630239415`*^9}, {
   3.963533909453576*^9, 3.9635339504877653`*^9}, {3.963534009844136*^9, 
   3.9635340287712*^9}},
- CellLabel->"In[32]:="],
+ CellLabel->"In[32]:=",ExpressionUUID->"e72b6c1c-42e6-4c37-bcb1-91a1f831ffca"],
 
 Cell[BoxData[
  TagBox[
@@ -280,7 +287,7 @@ Cell[BoxData[
  CellChangeTimes->{
   3.96353386571053*^9, 3.9635339532275734`*^9, {3.9635340122012897`*^9, 
    3.963534031942264*^9}},
- CellLabel->"Out[32]="]
+ CellLabel->"Out[32]=",ExpressionUUID->"b1c35b8c-ea3e-46a7-9239-f9d43dda894e"]
 }, Open  ]],
 
 Cell[CellGroupData[{
@@ -302,20 +309,19 @@ Cell[BoxData[
      RowBox[{"0.3", " ", 
       RowBox[{"Cos", "[", 
        RowBox[{"2", " ", "Pi", " ", "s"}], "]"}], " ", "breathes", " ", 
-      "between", " ", "0.9", " ", "and", " ", "0.3", " ", "as", " ", "the", 
-      " ", "homotopy", " ", "parameter", " ", "s", " ", "runs", " ", "0", " ",
-       "to", " ", "1"}]}], ",", " ", 
+      "between", " ", "0.9", " ", "and", " ", "0.3", " ", "as", " ", "the", " ",
+       "homotopy", " ", "parameter", " ", "s", " ", "runs", " ", "0", " ", 
+      "to", " ", "1"}]}], ",", " ", 
     RowBox[{
      RowBox[{
      "but", " ", "it", " ", "always", " ", "encircles", " ", "the", " ", 
       "central", " ", "hole", " ", "and", " ", "at", " ", "s"}], " ", "=", 
      " ", 
      RowBox[{
-     "0.5", " ", "it", " ", "just", " ", "reaches", " ", "the", " ", "hole", 
-      " ", 
-      RowBox[{"boundary", ".", " ", "Demonstrates"}], " ", "that", " ", "a", 
-      " ", "loop", " ", "around", " ", "the", " ", "hole", " ", "cannot", " ",
-       "be", " ", "contracted", " ", "to", " ", "a", " ", "point"}]}], ",", 
+     "0.5", " ", "it", " ", "just", " ", "reaches", " ", "the", " ", "hole", " ", 
+      RowBox[{"boundary", ".", " ", "Demonstrates"}], " ", "that", " ", "a", " ",
+       "loop", " ", "around", " ", "the", " ", "hole", " ", "cannot", " ", 
+      "be", " ", "contracted", " ", "to", " ", "a", " ", "point"}]}], ",", 
     " ", 
     RowBox[{
     "so", " ", "the", " ", "annulus", " ", "has", " ", "nontrivial", " ", 
@@ -334,8 +340,7 @@ Cell[BoxData[
          RowBox[{"holeRadius", "=", "0.3"}], ",", 
          RowBox[{"outerRadius", "=", "1"}], ",", "loop", ",", "tParam", ",", 
          "angle", ",", 
-         RowBox[{"numPoints", "=", "200"}], ",", "baseLoopRadius"}], "}"}], 
-       ",", 
+         RowBox[{"numPoints", "=", "200"}], ",", "baseLoopRadius"}], "}"}], ",", 
        RowBox[{
         RowBox[{"baseLoopRadius", "=", 
          RowBox[{"0.6", "+", 
@@ -384,11 +389,11 @@ Cell[BoxData[
      RowBox[{"{", 
       RowBox[{
        RowBox[{"{", 
-        RowBox[{"s", ",", "0", ",", "\"\<Homotopy parameter\>\""}], "}"}], 
-       ",", "0", ",", "1"}], "}"}]}], "]"}], "\n"}]}]], "Input",
+        RowBox[{"s", ",", "0", ",", "\"\<Homotopy parameter\>\""}], "}"}], ",",
+        "0", ",", "1"}], "}"}]}], "]"}], "\n"}]}]], "Input",
  CellChangeTimes->{{3.964259898120243*^9, 3.9642598981215506`*^9}, {
   3.964260041189141*^9, 3.9642600666070633`*^9}},
- CellLabel->"In[37]:="],
+ CellLabel->"In[37]:=",ExpressionUUID->"846c4f98-7368-47a7-8a24-adb5b5fbcecb"],
 
 Cell[BoxData[
  TagBox[
@@ -440,7 +445,7 @@ $CellContext`numPoints$ =
    StripOnInput->False],
   Manipulate`InterpretManipulate[1]]], "Output",
  CellChangeTimes->{3.9642598994548492`*^9, 3.9642600699077854`*^9},
- CellLabel->"Out[37]="]
+ CellLabel->"Out[37]=",ExpressionUUID->"3771c045-f26c-4ba6-bd09-67fc468a2656"]
 }, Open  ]],
 
 Cell[CellGroupData[{
@@ -450,8 +455,8 @@ Cell[BoxData[
   RowBox[{"(*", " ", 
    RowBox[{
     RowBox[{
-    "A", " ", "red", " ", "latitude", " ", "circle", " ", "on", " ", "the", 
-     " ", "unit", " ", 
+    "A", " ", "red", " ", "latitude", " ", "circle", " ", "on", " ", "the", " ",
+      "unit", " ", 
      RowBox[{"sphere", ":", " ", 
       RowBox[{
        RowBox[{
@@ -467,19 +472,18 @@ Cell[BoxData[
             RowBox[{"1", "-", "v"}], "]"}]}], ",", " ", 
           RowBox[{"Cos", "[", 
            RowBox[{"1", "-", "v"}], "]"}]}], "}"}], " ", "traces", " ", "the",
-         " ", "parallel", " ", "at", " ", "polar", " ", "angle", " ", "1"}], 
-       "-", 
+         " ", "parallel", " ", "at", " ", "polar", " ", "angle", " ", "1"}], "-", 
        RowBox[{
-        RowBox[{"v", ".", " ", "As"}], " ", "v", " ", "is", " ", "animated", 
-        " ", "from"}], " ", "-", 
+        RowBox[{"v", ".", " ", "As"}], " ", "v", " ", "is", " ", "animated", " ",
+         "from"}], " ", "-", 
        RowBox[{
-        RowBox[{"1", "/", "2"}], " ", "up", " ", "to", " ", "1", " ", "the", 
-        " ", "polar", " ", "angle", " ", "1"}], "-", 
+        RowBox[{"1", "/", "2"}], " ", "up", " ", "to", " ", "1", " ", "the", " ",
+         "polar", " ", "angle", " ", "1"}], "-", 
        RowBox[{"v", " ", "decreases", " ", "to", " ", "0"}]}]}]}], ",", " ", 
     RowBox[{
      RowBox[{
-     "so", " ", "the", " ", "circle", " ", "slides", " ", "up", " ", "and", 
-      " ", "shrinks", " ", "to", " ", "the", " ", "north", " ", "pole", " ", 
+     "so", " ", "the", " ", "circle", " ", "slides", " ", "up", " ", "and", " ",
+       "shrinks", " ", "to", " ", "the", " ", "north", " ", "pole", " ", 
       RowBox[{
        RowBox[{"{", 
         RowBox[{"0", ",", "0", ",", "1"}], "}"}], ".", " ", "Shows"}], " ", 
@@ -522,7 +526,7 @@ Cell[BoxData[
       RowBox[{
        RowBox[{"-", "1"}], "/", "2"}], ",", "1"}], "}"}]}], "]"}]}]], "Input",\
 
- CellLabel->"In[51]:="],
+ CellLabel->"In[51]:=",ExpressionUUID->"b685ed42-1646-4464-b6f6-943351edcc5a"],
 
 Cell[BoxData[
  TagBox[
@@ -570,7 +574,7 @@ Cell[BoxData[
    StripOnInput->False],
   Manipulate`InterpretManipulate[1]]], "Output",
  CellChangeTimes->{3.9642612611031475`*^9},
- CellLabel->"Out[51]="]
+ CellLabel->"Out[51]=",ExpressionUUID->"c3d4091b-9397-4c05-8836-e781b792f55c"]
 }, Open  ]],
 
 Cell[CellGroupData[{
@@ -580,13 +584,21 @@ Cell[BoxData[
   RowBox[{"(*", " ", 
    RowBox[{
     RowBox[{
-    "Contracting", " ", "a", " ", "loop", " ", "on", " ", "the", " ", "unit", 
-     " ", "sphere", " ", "to", " ", "a", " ", 
-     RowBox[{"point", ":", " ", 
+    "A", " ", "loop", " ", "on", " ", "the", " ", "unit", " ", "sphere", " ", 
+     "with", " ", "a", " ", 
+     RowBox[{"hole", ":", " ", 
       RowBox[{
-       RowBox[{
-       "the", " ", "red", " ", "circle", " ", "is", " ", "the", " ", 
-        "parallel", " ", "at", " ", "polar", " ", "angle", " ", 
+       RowBox[{"the", " ", "black", " ", "disk", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+          "radius", " ", "0.12", " ", "at", " ", "the", " ", "north", " ", 
+           "pole"}], ",", " ", 
+          RowBox[{"z", " ", "=", " ", "1"}]}], ")"}], " ", "is", " ", "cut", " ",
+         "out", " ", "of", " ", "the", " ", 
+        RowBox[{"sphere", ".", " ", "The"}], " ", "red", " ", "circle", " ", 
+        "is", " ", "the", " ", "parallel", " ", "at", " ", "polar", " ", 
+        "angle", " ", 
         RowBox[{"Pi", "/", "2"}]}], " ", "-", " ", 
        RowBox[{"v", 
         RowBox[{"(", 
@@ -594,110 +606,113 @@ Cell[BoxData[
           RowBox[{"Pi", "/", "2"}], " ", "-", " ", 
           RowBox[{"ArcSin", "[", "0.12", "]"}]}], ")"}]}]}]}]}], ",", " ", 
     RowBox[{
+     RowBox[{"the", " ", "equator", " ", "at", " ", "v"}], " ", "=", " ", 
      RowBox[{
-     "which", " ", "is", " ", "the", " ", "equator", " ", "at", " ", "v"}], 
-     " ", "=", " ", 
+     "0.", " ", "As", " ", "v", " ", "runs", " ", "from", " ", "0", " ", "to",
+       " ", "1", " ", "the", " ", "loop", " ", "is", " ", "pushed", " ", 
+      "north", " ", "and", " ", "stops", " ", "at", " ", "the", " ", "edge", " ",
+       "of", " ", "the", " ", 
+      RowBox[{"hole", ":", " ", 
+       RowBox[{
+       "it", " ", "cannot", " ", "be", " ", "shrunk", " ", "to", " ", "a", " ",
+         "point", " ", "through", " ", "the", " ", "north", " ", 
+        RowBox[{"pole", ".", " ", "A"}], " ", "sphere", " ", "with", " ", 
+        "one", " ", "hole", " ", "is", " ", "still", " ", "topologically", " ",
+         "a", " ", "disk"}]}]}]}], ",", " ", 
+    RowBox[{
      RowBox[{
-      RowBox[{
-      "0", " ", "and", " ", "a", " ", "tiny", " ", "circle", " ", "near", " ",
-        "the", " ", "north", " ", "pole", " ", "at", " ", "v"}], " ", "=", 
+     "so", " ", "the", " ", "loop", " ", "could", " ", "be", " ", 
+      "contracted", " ", "over", " ", "the", " ", "south", " ", "pole"}], ";",
       " ", 
-      RowBox[{
-      "1.", " ", "The", " ", "black", " ", "polygon", " ", "marks", " ", 
-       "the", " ", "target", " ", "point", " ", "at", " ", "the", " ", 
-       "north", " ", "pole"}]}]}], ",", " ", 
-    RowBox[{"z", " ", "=", " ", 
-     RowBox[{"1", " ", "and", " ", "radius", " ", 
-      RowBox[{"0.12", ".", " ", "As"}], " ", "v", " ", "runs", " ", "0", " ", 
-      "to", " ", "1", " ", "the", " ", "equatorial", " ", "great", " ", 
-      "circle", " ", "sweeps", " ", "up", " ", "and", " ", "collapses", " ", 
-      "onto", " ", "that", " ", "point"}]}], ",", " ", 
-    RowBox[{
      RowBox[{
-     "again", " ", "illustrating", " ", "that", " ", "the", " ", "2"}], "-", 
-     RowBox[{"sphere", " ", "is", " ", "simply", " ", 
-      RowBox[{"connected", "."}]}]}]}], " ", "*)"}], "\[IndentingNewLine]", 
-  RowBox[{
-   RowBox[{"Animate", "[", 
-    RowBox[{
-     RowBox[{"Show", "[", 
-      RowBox[{
+     "removing", " ", "a", " ", "second", " ", "disk", " ", "there", " ", 
+      "would", " ", "trap", " ", "it"}]}], ",", " ", 
+    RowBox[{"as", " ", "on", " ", "a", " ", 
+     RowBox[{"cylinder", "."}]}]}], " ", "*)"}], "\n", 
+  RowBox[{"Animate", "[", 
+   RowBox[{
+    RowBox[{"Show", "[", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"Graphics3D", "[", 
+         RowBox[{"{", 
+          RowBox[{"Sphere", "[", 
+           RowBox[{"{", 
+            RowBox[{"0", ",", " ", "0", ",", " ", "0"}], "}"}], "]"}], "}"}], 
+         "]"}], ",", " ", "\n", "   ", 
+        RowBox[{"Graphics3D", "[", 
+         RowBox[{"{", 
+          RowBox[{"Black", ",", " ", "\n", "     ", 
+           RowBox[{"Polygon", "[", 
+            RowBox[{"Table", "[", 
+             RowBox[{
+              RowBox[{"{", 
+               RowBox[{
+                RowBox[{"0.12", " ", 
+                 RowBox[{"Cos", "[", "\[Theta]", "]"}]}], ",", " ", 
+                RowBox[{"0.12", " ", 
+                 RowBox[{"Sin", "[", "\[Theta]", "]"}]}], ",", " ", "1"}], 
+               "}"}], ",", " ", 
+              RowBox[{"{", 
+               RowBox[{"\[Theta]", ",", " ", "0", ",", " ", 
+                RowBox[{"2", " ", "Pi"}], ",", " ", 
+                RowBox[{"Pi", "/", "40"}]}], "}"}]}], "]"}], "]"}]}], "}"}], 
+         "]"}], ",", "\n", "    ", 
+        RowBox[{"ParametricPlot3D", "[", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"{", 
+            RowBox[{
+             RowBox[{
+              RowBox[{"Cos", "[", "u", "]"}], "*", 
+              RowBox[{"Sin", "[", "\[Theta]", "]"}]}], ",", " ", 
+             RowBox[{
+              RowBox[{"Sin", "[", "u", "]"}], "*", 
+              RowBox[{"Sin", "[", "\[Theta]", "]"}]}], ",", " ", 
+             RowBox[{"Cos", "[", "\[Theta]", "]"}]}], "}"}], " ", "/.", " ", 
+           "\n", "     ", 
+           RowBox[{"\[Theta]", " ", "->", " ", 
+            RowBox[{
+             RowBox[{"(", 
+              RowBox[{"Pi", "/", "2"}], ")"}], " ", "-", " ", 
+             RowBox[{"v", "*", 
+              RowBox[{"(", 
+               RowBox[{
+                RowBox[{"(", 
+                 RowBox[{"Pi", "/", "2"}], ")"}], " ", "-", " ", 
+                RowBox[{"ArcSin", "[", "0.12", "]"}]}], ")"}]}]}]}]}], ",", 
+          " ", 
+          RowBox[{"{", 
+           RowBox[{"u", ",", " ", "0", ",", " ", 
+            RowBox[{"2", " ", "Pi"}]}], "}"}], ",", " ", "\n", "    ", 
+          RowBox[{"PlotStyle", " ", "->", " ", 
+           RowBox[{"{", 
+            RowBox[{"Red", ",", " ", "Thick"}], "}"}]}]}], "]"}]}], "}"}], ",",
+       " ", 
+      RowBox[{"Boxed", " ", "->", " ", "True"}], ",", " ", 
+      RowBox[{"Axes", " ", "->", " ", "False"}], ",", " ", "\n", "  ", 
+      RowBox[{"SphericalRegion", " ", "->", " ", "True"}], ",", " ", "\n", 
+      "  ", 
+      RowBox[{"PlotRange", " ", "->", " ", 
        RowBox[{"{", 
         RowBox[{
-         RowBox[{"Graphics3D", "[", 
-          RowBox[{"{", 
-           RowBox[{"Sphere", "[", 
-            RowBox[{"{", 
-             RowBox[{"0", ",", "0", ",", "0"}], "}"}], "]"}], "}"}], "]"}], 
-         ",", 
-         RowBox[{"Graphics3D", "[", 
-          RowBox[{"{", 
-           RowBox[{"Black", ",", 
-            RowBox[{"Polygon", "[", 
-             RowBox[{"Table", "[", 
-              RowBox[{
-               RowBox[{"{", 
-                RowBox[{
-                 RowBox[{"0.12", " ", 
-                  RowBox[{"Cos", "[", "\[Theta]", "]"}]}], ",", 
-                 RowBox[{"0.12", " ", 
-                  RowBox[{"Sin", "[", "\[Theta]", "]"}]}], ",", "1"}], "}"}], 
-               ",", 
-               RowBox[{"{", 
-                RowBox[{"\[Theta]", ",", "0", ",", 
-                 RowBox[{"2", " ", "Pi"}], ",", 
-                 RowBox[{"Pi", "/", "40"}]}], "}"}]}], "]"}], "]"}]}], "}"}], 
-          "]"}], ",", 
-         RowBox[{"ParametricPlot3D", "[", 
+         RowBox[{"{", 
           RowBox[{
-           RowBox[{
-            RowBox[{"{", 
-             RowBox[{
-              RowBox[{
-               RowBox[{"Cos", "[", "u", "]"}], "*", 
-               RowBox[{"Sin", "[", "\[Theta]", "]"}]}], ",", 
-              RowBox[{
-               RowBox[{"Sin", "[", "u", "]"}], "*", 
-               RowBox[{"Sin", "[", "\[Theta]", "]"}]}], ",", 
-              RowBox[{"Cos", "[", "\[Theta]", "]"}]}], "}"}], "/.", " ", 
-            RowBox[{"\[Theta]", "->", 
-             RowBox[{
-              RowBox[{"(", 
-               RowBox[{"Pi", "/", "2"}], ")"}], "-", 
-              RowBox[{"v", "*", 
-               RowBox[{"(", 
-                RowBox[{
-                 RowBox[{"(", 
-                  RowBox[{"Pi", "/", "2"}], ")"}], "-", 
-                 RowBox[{"ArcSin", "[", "0.12", "]"}]}], ")"}]}]}]}]}], ",", 
-           RowBox[{"{", 
-            RowBox[{"u", ",", "0", ",", 
-             RowBox[{"2", " ", "Pi"}]}], "}"}], ",", 
-           RowBox[{"PlotStyle", "->", 
-            RowBox[{"{", 
-             RowBox[{"Red", ",", "Thick"}], "}"}]}]}], "]"}]}], "}"}], ",", 
-       RowBox[{"Boxed", "->", "True"}], ",", 
-       RowBox[{"Axes", "->", "False"}], ",", 
-       RowBox[{"SphericalRegion", "->", "True"}], ",", 
-       RowBox[{"PlotRange", "->", 
-        RowBox[{"{", 
-         RowBox[{
-          RowBox[{"{", 
-           RowBox[{
-            RowBox[{"-", "1.2"}], ",", "1.2"}], "}"}], ",", 
-          RowBox[{"{", 
-           RowBox[{
-            RowBox[{"-", "1.2"}], ",", "1.2"}], "}"}], ",", 
-          RowBox[{"{", 
-           RowBox[{
-            RowBox[{"-", "1.2"}], ",", "1.2"}], "}"}]}], "}"}]}]}], "]"}], 
-     ",", 
-     RowBox[{"{", 
-      RowBox[{"v", ",", "0", ",", "1"}], "}"}]}], "]"}], "\n"}]}]], "Input",
+           RowBox[{"-", "1.2"}], ",", " ", "1.2"}], "}"}], ",", " ", 
+         RowBox[{"{", 
+          RowBox[{
+           RowBox[{"-", "1.2"}], ",", " ", "1.2"}], "}"}], ",", " ", 
+         RowBox[{"{", 
+          RowBox[{
+           RowBox[{"-", "1.2"}], ",", " ", "1.2"}], "}"}]}], "}"}]}]}], "]"}],
+     ",", " ", 
+    RowBox[{"{", 
+     RowBox[{"v", ",", " ", "0", ",", " ", "1"}], "}"}]}], "]"}]}]], "Input",
  CellChangeTimes->{{3.96426144401241*^9, 3.96426144401241*^9}, {
   3.964261507137218*^9, 3.9642615393333683`*^9}, {3.9642615912921333`*^9, 
   3.9642616168458805`*^9}},
- CellLabel->"In[57]:="],
+ CellLabel->"In[57]:=",ExpressionUUID->"8c7cb93b-2108-4e76-a576-6fcc8ec75415"],
 
 Cell[BoxData[
  TagBox[
@@ -756,13 +771,14 @@ Cell[BoxData[
   Manipulate`InterpretManipulate[1]]], "Output",
  CellChangeTimes->{3.964261445323658*^9, 3.9642615605743723`*^9, 
   3.964261619929467*^9},
- CellLabel->"Out[57]="]
+ CellLabel->"Out[57]=",ExpressionUUID->"67512614-4a5d-4a20-94d6-56c6e6e2bec9"]
 }, Open  ]]
 },
 WindowSize->{1141.2, 568.8},
 WindowMargins->{{0, Automatic}, {Automatic, 0}},
-FrontEndVersion->"12.3 for Linux x86 (64-bit) (May 11, 2021)",
-StyleDefinitions->"Default.nb"
+FrontEndVersion->"15.0 for Linux x86 (64-bit) (May 19, 2026)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"e220b1fc-4c85-49e7-8220-9b65d6fa20b4"
 ]
 (* End of Notebook Content *)
 
@@ -775,30 +791,30 @@ CellTagsIndex->{}
 *)
 (*NotebookFileOutline
 Notebook[{
-Cell[558, 20, 279, 6, 70, "Input",ExpressionUUID->"9ceb6c43-202a-4dc7-a093-de19fa4a9f74"],
+Cell[554, 20, 339, 8, 70, "Input",ExpressionUUID->"4cefc290-eb12-4d89-ae1c-e7620197db6d"],
 Cell[CellGroupData[{
-Cell[862, 30, 2587, 66, 70, "Input",ExpressionUUID->"57a5a175-602e-40bd-a531-e3c4cca53328"],
-Cell[3452, 98, 1688, 36, 70, "Output",ExpressionUUID->"c7ee159e-fb72-4755-9179-36783d69fad4"]
+Cell[918, 32, 2627, 64, 70, "Input",ExpressionUUID->"cdb82808-a978-48cd-ac39-cbe155c002c3"],
+Cell[3548, 98, 1743, 36, 70, "Output",ExpressionUUID->"b354dc9f-8472-4403-96af-3fea25ede88b"]
 }, Open  ]],
-Cell[5155, 137, 145, 2, 70, "Input",ExpressionUUID->"0474aa9b-264d-462e-89e2-869099fb0204"],
-Cell[5303, 141, 120, 2, 70, "Input",ExpressionUUID->"f6c9c181-d421-4b34-89c5-20f76a9c13c0"],
-Cell[5426, 145, 240, 3, 70, "Input",ExpressionUUID->"901547e8-7c52-491f-83fb-7c01f5157d75"],
-Cell[5669, 150, 92, 1, 70, "Input",ExpressionUUID->"67da6f49-f576-4bc8-9f6a-a5335dd42ee8"],
+Cell[5306, 137, 205, 4, 70, "Input",ExpressionUUID->"3de8f87f-31bc-49b4-a11b-8033341bb970"],
+Cell[5514, 143, 177, 3, 70, "Input",ExpressionUUID->"1480818e-9872-4368-a2f5-8c66f2bb043d"],
+Cell[5694, 148, 300, 5, 70, "Input",ExpressionUUID->"3a68890d-52f5-4e6e-9b9f-567430325241"],
+Cell[5997, 155, 152, 3, 70, "Input",ExpressionUUID->"6af4ee69-168e-4022-a457-18522f1c6736"],
 Cell[CellGroupData[{
-Cell[5786, 155, 3197, 85, 70, "Input",ExpressionUUID->"ca1c97ad-17e1-466c-91e3-7107c83c5c5f"],
-Cell[8986, 242, 1885, 40, 70, "Output",ExpressionUUID->"c101a573-4cc7-4f4c-b95c-e49b5d05a20b"]
-}, Open  ]],
-Cell[CellGroupData[{
-Cell[10908, 287, 4222, 103, 70, "Input",ExpressionUUID->"aee42415-caf8-4743-baf6-90a83919c4d9"],
-Cell[15133, 392, 2556, 50, 70, "Output",ExpressionUUID->"d6c6b0a4-d085-4026-8fe8-0f9a9240bcdb"]
+Cell[6174, 162, 3252, 85, 70, "Input",ExpressionUUID->"e72b6c1c-42e6-4c37-bcb1-91a1f831ffca"],
+Cell[9429, 249, 1940, 40, 70, "Output",ExpressionUUID->"b1c35b8c-ea3e-46a7-9239-f9d43dda894e"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[17726, 447, 2933, 77, 70, "Input",ExpressionUUID->"69947a54-7601-4ca4-84f4-e091f4518986"],
-Cell[20662, 526, 2182, 46, 70, "Output",ExpressionUUID->"484d8a18-0a76-4bd4-879e-72404097ef90"]
+Cell[11406, 294, 4262, 101, 70, "Input",ExpressionUUID->"846c4f98-7368-47a7-8a24-adb5b5fbcecb"],
+Cell[15671, 397, 2611, 50, 70, "Output",ExpressionUUID->"3771c045-f26c-4ba6-bd09-67fc468a2656"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[22881, 577, 4827, 122, 70, "Input",ExpressionUUID->"8dbcd408-d612-4942-91db-04481c8ee9f8"],
-Cell[27711, 701, 2662, 57, 70, "Output",ExpressionUUID->"2164ff16-64f7-4e1f-87b1-9d97fdb8e580"]
+Cell[18319, 452, 2980, 76, 70, "Input",ExpressionUUID->"b685ed42-1646-4464-b6f6-943351edcc5a"],
+Cell[21302, 530, 2237, 46, 70, "Output",ExpressionUUID->"c3d4091b-9397-4c05-8836-e781b792f55c"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[23576, 581, 5563, 133, 70, "Input",ExpressionUUID->"8c7cb93b-2108-4e76-a576-6fcc8ec75415"],
+Cell[29142, 716, 2717, 57, 70, "Output",ExpressionUUID->"67512614-4a5d-4a20-94d6-56c6e6e2bec9"]
 }, Open  ]]
 }
 ]

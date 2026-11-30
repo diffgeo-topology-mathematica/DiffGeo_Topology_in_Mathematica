@@ -89,7 +89,7 @@ DiffGeo_Topology_in_Mathematica/
 |---|---|
 | `Manifold_examples.nb` | Worked examples of manifolds and charts |
 | `Stereographic_Projection.nb` | Stereographic projection of the sphere |
-| `Tangent_space.nb` | Tangent spaces |
+| `Tangent_space.nb` | Tangent spaces: links to related Wolfram Demonstrations |
 | `Tangent_vector.nb` | Tangent vectors and their action on functions |
 | `Vector_fields.nb` | Vector fields and their visualization |
 | `Vector-calculus.nb` | Grad/div/curl and classical vector calculus |
@@ -103,6 +103,7 @@ DiffGeo_Topology_in_Mathematica/
 | `Exterior-derivative.nb` | The exterior derivative `d` |
 | `Forms.nb` | Differential forms and the wedge product |
 | `Hodge.nb` | Hodge star, duals, and orientation |
+| `mukhi.nb` | Hodge star of forms on ℝ³ (the cross product as a Hodge dual) |
 | `exactform.nb` | Closed vs. exact forms |
 | `Stokesexamples.nb` | Generalized Stokes' theorem: volumes, fluxes, chains & boundaries |
 | `Metric3d.nb` | Metrics, inner products of vectors and 1‑forms |
@@ -148,7 +149,6 @@ DiffGeo_Topology_in_Mathematica/
 | `berrymagnetic.nb` | Berry phase / curvature of a spin in a magnetic field (monopole, Chern number 1) |
 | `berry_curvature.nb` | Haldane model: Berry curvature and the Chern number (Fukui–Hatsugai–Suzuki) |
 | `Visualize_Berry_curvature_z.nb` | 3‑D visualization of Berry curvature / orbital moment (uses `MaTeX`) |
-| `mukhi.nb` | Conformal‑field‑theory computations |
 
 ## Bundled packages & credits
 

@@ -3,26 +3,30 @@
 (*** Wolfram Notebook File ***)
 (* http://www.wolfram.com/nb *)
 
-(* CreatedBy='Mathematica 12.3' *)
+(* CreatedBy='Wolfram 15.0' *)
 
 (*CacheID: 234*)
 (* Internal cache information:
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
-NotebookDataPosition[       158,          7]
-NotebookDataLength[    121564,       2335]
-NotebookOptionsPosition[    119368,       2295]
-NotebookOutlinePosition[    119757,       2311]
-CellTagsIndexPosition[    119714,       2308]
+NotebookDataPosition[       154,          7]
+NotebookDataLength[    122771,       2337]
+NotebookOptionsPosition[    120522,       2296]
+NotebookOutlinePosition[    120958,       2313]
+CellTagsIndexPosition[    120915,       2310]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
 Notebook[{
 Cell["Tangent vector of a curve on a sphere:", "Text",
- CellChangeTimes->{{3.945122065272797*^9, 3.945122079593258*^9}}],
+ CellChangeTimes->{{3.945122065272797*^9, 
+  3.945122079593258*^9}},ExpressionUUID->"1c1c896b-47b3-4769-a0c2-\
+b2a7ed8df0f2"],
 
 Cell["Example1: ", "Text",
- CellChangeTimes->{{3.945128056103236*^9, 3.9451280595189133`*^9}}],
+ CellChangeTimes->{{3.945128056103236*^9, 
+  3.9451280595189133`*^9}},ExpressionUUID->"10505ff4-f07c-4bd7-9150-\
+3df8fe957b56"],
 
 Cell[BoxData[
  RowBox[{
@@ -66,8 +70,7 @@ Cell[BoxData[
         RowBox[{"Curve", "[", "t", "]"}], ",", "t"}], "]"}], "[", 
       RowBox[{"[", 
        RowBox[{
-        RowBox[{"-", "1"}], ",", "1"}], "]"}], "]"}]}], ";"}], 
-   "\[IndentingNewLine]", 
+        RowBox[{"-", "1"}], ",", "1"}], "]"}], "]"}]}], ";"}], "\[IndentingNewLine]", 
    RowBox[{
     RowBox[{"arrowtangent", " ", "=", " ", 
      RowBox[{"Arrow", "[", 
@@ -83,7 +86,7 @@ Cell[BoxData[
    3.945122622213711*^9, 3.9451226241160994`*^9}, {3.9451279826893387`*^9, 
    3.945128012042095*^9}, 3.945128043448797*^9, {3.945128075008189*^9, 
    3.945128078953659*^9}, {3.945128936862101*^9, 3.945128958709278*^9}},
- CellLabel->"In[32]:="],
+ CellLabel->"In[32]:=",ExpressionUUID->"0ce660ab-45e8-4ad7-8923-13df9adf0ece"],
 
 Cell[CellGroupData[{
 
@@ -99,9 +102,8 @@ Cell[BoxData[
        "the", " ", "blue", " ", "unit"}], "-", 
      RowBox[{
      "tangent", " ", "arrow", " ", "sliding", " ", "along", " ", "as", " ", 
-      "the", " ", "parameter", " ", "t", " ", "runs", " ", "over", " ", "0", 
-      " ", "to", " ", "4", " ", "Pi"}]}]}], " ", "*)"}], 
-  "\[IndentingNewLine]", 
+      "the", " ", "parameter", " ", "t", " ", "runs", " ", "over", " ", "0", " ",
+       "to", " ", "4", " ", "Pi"}]}]}], " ", "*)"}], "\[IndentingNewLine]", 
   RowBox[{"Manipulate", "[", 
    RowBox[{
     RowBox[{
@@ -122,8 +124,7 @@ Cell[BoxData[
          "Thick", ",", "Blue", ",", "arrowtangent", ",", "Gray", ",", 
           RowBox[{"Opacity", "[", "0.5", "]"}], ",", 
           RowBox[{"Sphere", "[", "]"}]}], "}"}], "]"}], ",", 
-       RowBox[{"PlotRange", "\[Rule]", "1.5"}]}], "]"}], "//", "Evaluate"}], 
-    ",", 
+       RowBox[{"PlotRange", "\[Rule]", "1.5"}]}], "]"}], "//", "Evaluate"}], ",", 
     RowBox[{"{", 
      RowBox[{"t", ",", "0", ",", 
       RowBox[{"4", "Pi"}], ",", 
@@ -135,7 +136,7 @@ Cell[BoxData[
   3.945122432100127*^9, 3.9451224356433372`*^9}, {3.945122485253501*^9, 
   3.945122486093528*^9}, {3.945128082521214*^9, 3.945128089177289*^9}, {
   3.9451289522947598`*^9, 3.9451289537345057`*^9}},
- CellLabel->"In[31]:="],
+ CellLabel->"In[31]:=",ExpressionUUID->"0b769e42-3ecf-45de-9451-02408f705482"],
 
 Cell[BoxData[
  TagBox[
@@ -449,12 +450,14 @@ T7ckkw==
    3.945122486762286*^9}, 3.945122584632876*^9, 3.9451226259126463`*^9, {
    3.945127991783263*^9, 3.945128013402184*^9}, {3.9451280832259483`*^9, 
    3.945128089384941*^9}, 3.9451289570398197`*^9},
- CellLabel->"Out[31]="]
+ CellLabel->"Out[31]=",ExpressionUUID->"507493a3-99ce-45f4-9a91-df622a8c0884"]
 }, Open  ]],
 
 Cell["Example2: ", "Text",
  CellChangeTimes->{{3.945128056103236*^9, 3.9451280595189133`*^9}, {
-  3.9451282045043573`*^9, 3.945128204648699*^9}}],
+  3.9451282045043573`*^9, 
+  3.945128204648699*^9}},ExpressionUUID->"f00a12e6-6176-4b73-a591-\
+1ed01bbf0ea5"],
 
 Cell[BoxData[
  RowBox[{
@@ -463,8 +466,8 @@ Cell[BoxData[
     RowBox[{"Example", " ", "2", " ", 
      RowBox[{"setup", ":", " ", 
       RowBox[{
-      "Curve", " ", "is", " ", "a", " ", "spiral", " ", "lying", " ", "on", 
-       " ", "the", " ", "unit", " ", "sphere", " ", 
+      "Curve", " ", "is", " ", "a", " ", "spiral", " ", "lying", " ", "on", " ",
+        "the", " ", "unit", " ", "sphere", " ", 
        RowBox[{"(", 
         RowBox[{
          RowBox[{
@@ -479,8 +482,7 @@ Cell[BoxData[
        RowBox[{
         RowBox[{"t", " ", "on"}], " ", "-", 
         RowBox[{
-        "1", " ", "to", " ", "1", " ", "and", " ", "winding", " ", "a"}]}], 
-       "=", 
+        "1", " ", "to", " ", "1", " ", "and", " ", "winding", " ", "a"}]}], "=", 
        RowBox[{"4", " ", "times"}]}]}], ";", " ", 
      RowBox[{
      "tangent", " ", "is", " ", "its", " ", "unit", " ", "tangent", " ", "T", 
@@ -498,6 +500,8 @@ Cell[BoxData[
   RowBox[{
    RowBox[{
     RowBox[{"a", "=", "4"}], ";"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"Clear", "[", "Curve", "]"}], ";"}], "\[IndentingNewLine]", 
    RowBox[{
     RowBox[{
      RowBox[{"Curve", "[", "t_", "]"}], "=", 
@@ -524,8 +528,7 @@ Cell[BoxData[
         RowBox[{"Curve", "[", "t", "]"}], ",", "t"}], "]"}], "[", 
       RowBox[{"[", 
        RowBox[{
-        RowBox[{"-", "1"}], ",", "1"}], "]"}], "]"}]}], ";"}], 
-   "\[IndentingNewLine]", 
+        RowBox[{"-", "1"}], ",", "1"}], "]"}], "]"}]}], ";"}], "\[IndentingNewLine]", 
    RowBox[{
     RowBox[{"arrowtangent", " ", "=", " ", 
      RowBox[{"Arrow", "[", 
@@ -543,7 +546,7 @@ Cell[BoxData[
    3.945128078953659*^9}, {3.945128717596077*^9, 3.945128744460575*^9}, {
    3.945128778035262*^9, 3.9451288163734922`*^9}, {3.945128851694466*^9, 
    3.945128894701653*^9}},
- CellLabel->"In[23]:="],
+ CellLabel->"In[23]:=",ExpressionUUID->"2e40dd9a-ceb6-430d-8293-de61b5435ae2"],
 
 Cell[CellGroupData[{
 
@@ -582,8 +585,7 @@ Cell[BoxData[
          "Thick", ",", "Blue", ",", "arrowtangent", ",", "Gray", ",", 
           RowBox[{"Opacity", "[", "0.5", "]"}], ",", 
           RowBox[{"Sphere", "[", "]"}]}], "}"}], "]"}], ",", 
-       RowBox[{"PlotRange", "\[Rule]", "1.5"}]}], "]"}], "//", "Evaluate"}], 
-    ",", 
+       RowBox[{"PlotRange", "\[Rule]", "1.5"}]}], "]"}], "//", "Evaluate"}], ",", 
     RowBox[{"{", 
      RowBox[{"t", ",", 
       RowBox[{"-", "1"}], ",", "1", ",", 
@@ -596,7 +598,7 @@ Cell[BoxData[
   3.945122486093528*^9}, {3.945128082521214*^9, 3.945128089177289*^9}, {
   3.9451288025337477`*^9, 3.945128865493044*^9}, {3.945128914247381*^9, 
   3.945128918781858*^9}},
- CellLabel->"In[27]:="],
+ CellLabel->"In[27]:=",ExpressionUUID->"ef2015c9-e67e-4104-96d5-9a789053931b"],
 
 Cell[BoxData[
  TagBox[
@@ -1217,11 +1219,13 @@ f8XhfxQ2Akc=
    3.945127991783263*^9, 3.945128013402184*^9}, {3.9451280832259483`*^9, 
    3.945128089384941*^9}, {3.9451288180352297`*^9, 3.9451288349104767`*^9}, {
    3.945128865951107*^9, 3.945128922583955*^9}},
- CellLabel->"Out[27]="]
+ CellLabel->"Out[27]=",ExpressionUUID->"052f5db9-40a1-4b70-b609-8c55019b1cd3"]
 }, Open  ]],
 
 Cell["Example3: (taken from Mathematica documentation)", "Text",
- CellChangeTimes->{{3.945129419112842*^9, 3.945129456545313*^9}}],
+ CellChangeTimes->{{3.945129419112842*^9, 
+  3.945129456545313*^9}},ExpressionUUID->"a649e7e4-b325-45c2-b379-\
+2ecabae34478"],
 
 Cell[BoxData[
  RowBox[{
@@ -1270,8 +1274,7 @@ Cell[BoxData[
         RowBox[{"Curve", "[", "t", "]"}], ",", "t"}], "]"}], "[", 
       RowBox[{"[", 
        RowBox[{
-        RowBox[{"-", "1"}], ",", "1"}], "]"}], "]"}]}], ";"}], 
-   "\[IndentingNewLine]", 
+        RowBox[{"-", "1"}], ",", "1"}], "]"}], "]"}]}], ";"}], "\[IndentingNewLine]", 
    RowBox[{
     RowBox[{"arrowtangent", " ", "=", " ", 
      RowBox[{"Arrow", "[", 
@@ -1289,7 +1292,7 @@ Cell[BoxData[
    3.945128078953659*^9}, {3.945128717596077*^9, 3.945128744460575*^9}, {
    3.945128778035262*^9, 3.9451288163734922`*^9}, {3.945128851694466*^9, 
    3.945128894701653*^9}, {3.945129437635336*^9, 3.9451294588505363`*^9}},
- CellLabel->"In[37]:="],
+ CellLabel->"In[37]:=",ExpressionUUID->"b286157e-24f0-45dd-bdda-fd1f5805a025"],
 
 Cell[CellGroupData[{
 
@@ -1304,8 +1307,8 @@ Cell[BoxData[
        " ", "translucent", " ", "unit", " ", "sphere", " ", "with", " ", 
       "the", " ", "blue", " ", "unit"}], "-", 
      RowBox[{
-     "tangent", " ", "arrow", " ", "as", " ", "t", " ", "runs", " ", "over", 
-      " ", "0", " ", "to", " ", "4", " ", "Pi"}]}]}], " ", "*)"}], 
+     "tangent", " ", "arrow", " ", "as", " ", "t", " ", "runs", " ", "over", " ",
+       "0", " ", "to", " ", "4", " ", "Pi"}]}]}], " ", "*)"}], 
   "\[IndentingNewLine]", 
   RowBox[{"Manipulate", "[", 
    RowBox[{
@@ -1327,8 +1330,7 @@ Cell[BoxData[
          "Thick", ",", "Blue", ",", "arrowtangent", ",", "Gray", ",", 
           RowBox[{"Opacity", "[", "0.5", "]"}], ",", 
           RowBox[{"Sphere", "[", "]"}]}], "}"}], "]"}], ",", 
-       RowBox[{"PlotRange", "\[Rule]", "1.5"}]}], "]"}], "//", "Evaluate"}], 
-    ",", 
+       RowBox[{"PlotRange", "\[Rule]", "1.5"}]}], "]"}], "//", "Evaluate"}], ",", 
     RowBox[{"{", 
      RowBox[{"t", ",", "0", ",", 
       RowBox[{"4", "Pi"}], ",", 
@@ -1341,7 +1343,7 @@ Cell[BoxData[
   3.945122486093528*^9}, {3.945128082521214*^9, 3.945128089177289*^9}, {
   3.9451288025337477`*^9, 3.945128865493044*^9}, {3.945128914247381*^9, 
   3.945128918781858*^9}, {3.945129468617404*^9, 3.9451295094364357`*^9}},
- CellLabel->"In[43]:="],
+ CellLabel->"In[43]:=",ExpressionUUID->"17e21f23-0c5b-4612-a8c1-971cbae86887"],
 
 Cell[BoxData[
  TagBox[
@@ -1735,11 +1737,13 @@ tA==
    StripOnInput->False],
   Manipulate`InterpretManipulate[1]]], "Output",
  CellChangeTimes->{{3.945129460363263*^9, 3.9451295101234922`*^9}},
- CellLabel->"Out[43]="]
+ CellLabel->"Out[43]=",ExpressionUUID->"dad6c3c6-d273-433d-8690-553e3abdd6c0"]
 }, Open  ]],
 
 Cell["Example4:", "Text",
- CellChangeTimes->{{3.945129528433395*^9, 3.9451295305063963`*^9}}],
+ CellChangeTimes->{{3.945129528433395*^9, 
+  3.9451295305063963`*^9}},ExpressionUUID->"34fe088f-074b-4da3-a7cc-\
+26bd3ad87f6a"],
 
 Cell[BoxData[
  RowBox[{
@@ -1772,13 +1776,14 @@ Cell[BoxData[
      "first"}]}], " ", "*)"}], "\[IndentingNewLine]", 
   RowBox[{
    RowBox[{
+    RowBox[{"Clear", "[", "Curve", "]"}], ";"}], "\[IndentingNewLine]", 
+   RowBox[{
     RowBox[{
      RowBox[{"Curve", "[", "t_", "]"}], "=", 
      RowBox[{"{", 
       RowBox[{
        RowBox[{"Cos", "[", "t", "]"}], ",", 
-       RowBox[{"Sin", "[", "t", "]"}], ",", "0"}], "}"}]}], ";"}], 
-   "\[IndentingNewLine]", 
+       RowBox[{"Sin", "[", "t", "]"}], ",", "0"}], "}"}]}], ";"}], "\[IndentingNewLine]", 
    RowBox[{
     RowBox[{"tangent", " ", "=", " ", 
      RowBox[{
@@ -1787,8 +1792,7 @@ Cell[BoxData[
         RowBox[{"Curve", "[", "t", "]"}], ",", "t"}], "]"}], "[", 
       RowBox[{"[", 
        RowBox[{
-        RowBox[{"-", "1"}], ",", "1"}], "]"}], "]"}]}], ";"}], 
-   "\[IndentingNewLine]", 
+        RowBox[{"-", "1"}], ",", "1"}], "]"}], "]"}]}], ";"}], "\[IndentingNewLine]", 
    RowBox[{
     RowBox[{"arrowtangent", " ", "=", " ", 
      RowBox[{"Arrow", "[", 
@@ -1807,7 +1811,7 @@ Cell[BoxData[
    3.945128778035262*^9, 3.9451288163734922`*^9}, {3.945128851694466*^9, 
    3.945128894701653*^9}, {3.945129437635336*^9, 3.9451294588505363`*^9}, {
    3.9451296288198843`*^9, 3.9451296456749496`*^9}},
- CellLabel->"In[1]:="],
+ CellLabel->"In[1]:=",ExpressionUUID->"b88345cc-996e-4b94-b9f8-8766cd645c53"],
 
 Cell[BoxData[
  RowBox[{
@@ -1848,8 +1852,7 @@ Cell[BoxData[
          RowBox[{"Cos", "[", "t", "]"}]}]}], ",", 
        RowBox[{
         RowBox[{"1", "/", "4"}], 
-        RowBox[{"Sin", "[", "t", "]"}]}]}], "}"}]}], ";"}], 
-   "\[IndentingNewLine]", 
+        RowBox[{"Sin", "[", "t", "]"}]}]}], "}"}]}], ";"}], "\[IndentingNewLine]", 
    RowBox[{
     RowBox[{"tangent2", " ", "=", " ", 
      RowBox[{
@@ -1858,8 +1861,7 @@ Cell[BoxData[
         RowBox[{"Curve2", "[", "t", "]"}], ",", "t"}], "]"}], "[", 
       RowBox[{"[", 
        RowBox[{
-        RowBox[{"-", "1"}], ",", "1"}], "]"}], "]"}]}], ";"}], 
-   "\[IndentingNewLine]", 
+        RowBox[{"-", "1"}], ",", "1"}], "]"}], "]"}]}], ";"}], "\[IndentingNewLine]", 
    RowBox[{
     RowBox[{"arrowtangent2", " ", "=", " ", 
      RowBox[{"Arrow", "[", 
@@ -1873,7 +1875,7 @@ Cell[BoxData[
    3.945129839118145*^9, 3.9451298888368273`*^9}, {3.945129956295905*^9, 
    3.945129987784265*^9}, {3.945130045086252*^9, 3.9451300588554783`*^9}, 
    3.94513011189474*^9},
- CellLabel->"In[35]:="],
+ CellLabel->"In[35]:=",ExpressionUUID->"13ae6fb3-7d6b-499d-9e7b-962886b1ed0f"],
 
 Cell[CellGroupData[{
 
@@ -1934,8 +1936,7 @@ Cell[BoxData[
          "Thick", ",", "Red", ",", "arrowtangent2", ",", "Gray", ",", 
           RowBox[{"Opacity", "[", "0.5", "]"}], ",", 
           RowBox[{"Torus", "[", "]"}]}], "}"}], "]"}], ",", 
-       RowBox[{"PlotRange", "\[Rule]", "1.5"}]}], "]"}], "//", "Evaluate"}], 
-    ",", 
+       RowBox[{"PlotRange", "\[Rule]", "1.5"}]}], "]"}], "//", "Evaluate"}], ",", 
     RowBox[{"{", 
      RowBox[{"t", ",", "0", ",", 
       RowBox[{"2", "Pi"}], ",", 
@@ -1951,7 +1952,7 @@ Cell[BoxData[
   3.9451295413957567`*^9, 3.945129542845359*^9}, {3.945129649605316*^9, 
   3.945129650915287*^9}, {3.945129761124528*^9, 3.945129763821701*^9}, {
   3.945130070382997*^9, 3.9451300883049717`*^9}},
- CellLabel->"In[38]:="],
+ CellLabel->"In[38]:=",ExpressionUUID->"3f7c3f0f-9fe1-47ec-adbe-676c63b28e00"],
 
 Cell[BoxData[
  TagBox[
@@ -2093,8 +2094,7 @@ gwy4VzFgL/SeP5YLzY8XTesnynHvPR+Rcz42gHDZrWxs+HkP7goqnWYb9yV8
 zyxmrY672LRBsN8LT8IPVunscMNdQYazc8M2N9TfTisupuBe3zzy4GmsEzqX
 +7/sasJdgKNnX9mLZ2gdb993xOdxkB31xIASi+bxv5Jue5ZwPxlq9iIrVp/w
 /35nFzju87/f2Qv+8/8D4CbCiQ==
-               "]]}, 
-             "Charting`Private`Tag$6311#1"]}}, {}}, {{{{}, {}, 
+               "]]}, "Charting`Private`Tag$6311#1"]}}, {}}, {{{{}, {}, 
             Annotation[{
               AbsoluteThickness[2], 
               Thickness[Large], 
@@ -2215,8 +2215,7 @@ ysHRSOQ+mstsB0aHRv/93xqRXbOO4UP6yjsFwRmEf9N7HD/pcx29X4MwvyjC
 4bayBzUEBq+iHMjG0beZ8O0TNtH3fR1InwqVu76GcD1N4c6lK+xIl35/xV/4
 33O2YPYeKdaka1e0TnMTLiPUvb7M9yR6jxftaByEf3x9zSYqBc3jOi5rVFkJ
 3xV3xTcvRQvlrv99E/dRCvv3P3vh/wEImcYl
-               "]]}, 
-             "Charting`Private`Tag$6334#1"]}}, {}}, {
+               "]]}, "Charting`Private`Tag$6334#1"]}}, {}}, {
           Thickness[Large], 
           RGBColor[0, 0, 1], 
           Arrow[{{
@@ -2281,7 +2280,7 @@ ysHRSOQ+mstsB0aHRv/93xqRXbOO4UP6yjsFwRmEf9N7HD/pcx29X4MwvyjC
    3.945129843207924*^9, 3.94512989102556*^9}, {3.945129966703722*^9, 
    3.9451299906029453`*^9}, 3.945130048954111*^9, {3.945130082334743*^9, 
    3.945130113770524*^9}},
- CellLabel->"Out[38]="]
+ CellLabel->"Out[38]=",ExpressionUUID->"c6846904-ad6d-4858-8aa7-558908a7f350"]
 }, Open  ]],
 
 Cell["\<\
@@ -2291,13 +2290,16 @@ with a Method of Lagrange\[CloseCurlyDoubleQuote] Wolfram Demonstrations \
 Project. demonstrations.wolfram.com/\
 GeodesicsOfATorusSolvedWithAMethodOfLagrange/\
 \>", "Text",
- CellChangeTimes->{{3.945131183717639*^9, 3.9451312550790253`*^9}}]
+ CellChangeTimes->{{3.945131183717639*^9, 
+  3.9451312550790253`*^9}},ExpressionUUID->"a891ba2b-588f-44e6-9951-\
+f65fb76dbd18"]
 },
 WindowSize->{1440., 754.5},
 WindowMargins->{{0, Automatic}, {Automatic, 3.75}},
-TaggingRules->Association["TryRealOnly" -> False],
-FrontEndVersion->"12.3 for Linux x86 (64-bit) (May 11, 2021)",
-StyleDefinitions->"Default.nb"
+TaggingRules-><|"TryRealOnly" -> False|>,
+FrontEndVersion->"15.0 for Linux x86 (64-bit) (May 19, 2026)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"a9783972-ee4f-46cd-b033-e422e43b6b89"
 ]
 (* End of Notebook Content *)
 
@@ -2310,33 +2312,33 @@ CellTagsIndex->{}
 *)
 (*NotebookFileOutline
 Notebook[{
-Cell[558, 20, 120, 1, 70, "Text",ExpressionUUID->"8b0caf7c-df5f-485b-87dd-7556d95a73ef"],
-Cell[681, 23, 94, 1, 70, "Text",ExpressionUUID->"1a7f6b24-31f7-41c7-9070-c20bbbcc6831"],
-Cell[778, 26, 2255, 59, 70, "Input",ExpressionUUID->"99549d45-4bc9-480f-a31d-5839085f2c3c"],
+Cell[554, 20, 180, 3, 70, "Text",ExpressionUUID->"1c1c896b-47b3-4769-a0c2-b2a7ed8df0f2"],
+Cell[737, 25, 154, 3, 70, "Text",ExpressionUUID->"10505ff4-f07c-4bd7-9150-3df8fe957b56"],
+Cell[894, 30, 2306, 58, 70, "Input",ExpressionUUID->"0ce660ab-45e8-4ad7-8923-13df9adf0ece"],
 Cell[CellGroupData[{
-Cell[3058, 89, 1935, 48, 70, "Input",ExpressionUUID->"ed1331de-1e57-4218-b946-5b9f4dbfd7d3"],
-Cell[4996, 139, 17851, 312, 70, "Output",ExpressionUUID->"3b34978f-be4c-4309-9b82-15cda2b57be3"]
+Cell[3225, 92, 1982, 46, 70, "Input",ExpressionUUID->"0b769e42-3ecf-45de-9451-02408f705482"],
+Cell[5210, 140, 17906, 312, 70, "Output",ExpressionUUID->"507493a3-99ce-45f4-9a91-df622a8c0884"]
 }, Open  ]],
-Cell[22862, 454, 145, 2, 70, "Text",ExpressionUUID->"d1e843ff-584d-4f0d-96e4-51aaa97c68ab"],
-Cell[23010, 458, 3287, 87, 70, "Input",ExpressionUUID->"48a29414-1e2f-489a-a45e-c153bce3bbdd"],
+Cell[23131, 455, 205, 4, 70, "Text",ExpressionUUID->"f00a12e6-6176-4b73-a591-1ed01bbf0ea5"],
+Cell[23339, 461, 3415, 87, 70, "Input",ExpressionUUID->"2e40dd9a-ceb6-430d-8293-de61b5435ae2"],
 Cell[CellGroupData[{
-Cell[26322, 549, 1927, 49, 70, "Input",ExpressionUUID->"4198f11a-9eeb-484d-af66-cf6911157566"],
-Cell[28252, 600, 36646, 619, 70, "Output",ExpressionUUID->"f355e6af-965e-4400-b9a9-691247c17b03"]
+Cell[26779, 552, 1977, 48, 70, "Input",ExpressionUUID->"ef2015c9-e67e-4104-96d5-9a789053931b"],
+Cell[28759, 602, 36701, 619, 70, "Output",ExpressionUUID->"052f5db9-40a1-4b70-b609-8c55019b1cd3"]
 }, Open  ]],
-Cell[64913, 1222, 130, 1, 70, "Text",ExpressionUUID->"f14f2c0c-0479-448a-8aee-8dddcffea657"],
-Cell[65046, 1225, 2555, 66, 70, "Input",ExpressionUUID->"302777b7-96d9-4256-b041-a7f9a66ffffa"],
+Cell[65475, 1224, 190, 3, 70, "Text",ExpressionUUID->"a649e7e4-b325-45c2-b379-2ecabae34478"],
+Cell[65668, 1229, 2606, 65, 70, "Input",ExpressionUUID->"b286157e-24f0-45dd-bdda-fd1f5805a025"],
 Cell[CellGroupData[{
-Cell[67626, 1295, 1968, 48, 70, "Input",ExpressionUUID->"5a676ef4-788b-4420-88f0-5f032ea9b16d"],
-Cell[69597, 1345, 22745, 392, 70, "Output",ExpressionUUID->"26ba2b29-29c1-41a3-874a-7eb6ca22decb"]
+Cell[68299, 1298, 2018, 47, 70, "Input",ExpressionUUID->"17e21f23-0c5b-4612-a8c1-971cbae86887"],
+Cell[70320, 1347, 22800, 392, 70, "Output",ExpressionUUID->"dad6c3c6-d273-433d-8690-553e3abdd6c0"]
 }, Open  ]],
-Cell[92357, 1740, 93, 1, 70, "Text",ExpressionUUID->"9941c120-b7a0-4958-9666-ecf17efd6bbe"],
-Cell[92453, 1743, 2728, 66, 70, "Input",ExpressionUUID->"6cf9c57b-2b71-418c-8617-5d8269948150"],
-Cell[95184, 1811, 2296, 64, 70, "Input",ExpressionUUID->"b2931443-3143-436e-a071-00a5f6e370fd"],
+Cell[93135, 1742, 153, 3, 70, "Text",ExpressionUUID->"34fe088f-074b-4da3-a7cc-26bd3ad87f6a"],
+Cell[93291, 1747, 2860, 66, 70, "Input",ExpressionUUID->"b88345cc-996e-4b94-b9f8-8766cd645c53"],
+Cell[96154, 1815, 2343, 62, 70, "Input",ExpressionUUID->"13ae6fb3-7d6b-499d-9e7b-962886b1ed0f"],
 Cell[CellGroupData[{
-Cell[97505, 1879, 3099, 74, 70, "Input",ExpressionUUID->"7777a617-178f-42f2-bbe3-79bf13cf666f"],
-Cell[100607, 1955, 18374, 328, 70, "Output",ExpressionUUID->"601419f2-1d97-4ac1-be75-5593e46c9b01"]
+Cell[98522, 1881, 3149, 73, 70, "Input",ExpressionUUID->"3f7c3f0f-9fe1-47ec-adbe-676c63b28e00"],
+Cell[101674, 1956, 18401, 326, 70, "Output",ExpressionUUID->"c6846904-ad6d-4858-8aa7-558908a7f350"]
 }, Open  ]],
-Cell[118996, 2286, 368, 7, 70, "Text",ExpressionUUID->"653abcf0-2f54-445d-b1b1-ba728b78f5ac"]
+Cell[120090, 2285, 428, 9, 70, "Text",ExpressionUUID->"a891ba2b-588f-44e6-9951-f65fb76dbd18"]
 }
 ]
 *)
